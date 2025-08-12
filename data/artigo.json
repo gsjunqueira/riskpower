@@ -1,0 +1,84 @@
+{
+     "PB" : 100,
+
+     "DBAR": [
+          {"id": "B01"},
+          {"id": "B02"},
+          {"id": "B03"},
+          {"id": "B04"},
+          {"id": "B05"},
+          {"id": "B06"}
+     ],
+
+     "DGER_BASE": [
+          {"id": "GT01", "type": "thermal", "comb": "oil", "bus": "B01", "gmax": 40, "for_": 0.030, "taxa_falha": 6, "taxa_reparo": 194, "mttf": 1460, "mttr": 45},
+          {"id": "GT02", "type": "thermal", "comb": "oil", "bus": "B01", "gmax": 40, "for_": 0.030, "taxa_falha": 6, "taxa_reparo": 194, "mttf": 1460, "mttr": 45},
+          {"id": "GT03", "type": "thermal", "comb": "oil", "bus": "B01", "gmax": 10, "for_": 0.020, "taxa_falha": 4, "taxa_reparo": 196, "mttf": 2190, "mttr": 45},
+          {"id": "GT04", "type": "thermal", "comb": "oil", "bus": "B01", "gmax": 20, "for_": 0.025, "taxa_falha": 5, "taxa_reparo": 195, "mttf": 1752, "mttr": 45},
+
+          {"id": "GH01", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 5, "for_": 0.010, "taxa_falha": 2, "taxa_reparo": 198, "mttf": 4380, "mttr": 45},
+          {"id": "GH02", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 5, "for_": 0.010, "taxa_falha": 2, "taxa_reparo": 198, "mttf": 4380, "mttr": 45},
+          {"id": "GH03", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 40, "for_": 0.020, "taxa_falha": 3, "taxa_reparo": 147, "mttf": 2920, "mttr": 60},
+          {"id": "GH04", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55},
+          {"id": "GH05", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55},
+          {"id": "GH06", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55},
+          {"id": "GH07", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55}
+     ],
+
+     "DGER_MOD": [
+          {"id": "GT01", "type": "thermal", "comb": "oil", "bus": "B01", "gmax": 40, "for_": 0.030, "taxa_falha": 6, "taxa_reparo": 194, "mttf": 1460, "mttr": 45},
+          {"id": "GT02", "type": "thermal", "comb": "oil", "bus": "B01", "gmax": 40, "for_": 0.030, "taxa_falha": 6, "taxa_reparo": 194, "mttf": 1460, "mttr": 45},
+
+          {"id": "GW01", "type": "wind", "bus": "B01", "gmax": 45, "power_curve": {
+          "1": 9.80, "2": 8.50, "3": 8.00, "4": 6.90, "5": 6.90, "6": 7.65,
+          "7": 8.25, "8": 8.10, "9": 7.30, "10": 6.70, "11": 7.00, "12": 6.7,
+          "13": 5.90, "14": 6.40, "15": 7.30, "16": 8.20, "17": 9.00, "18": 9.40,
+          "19": 11.00, "20": 11.50, "21": 12.90, "22": 11.30, "23": 10.10, "0": 8.90 }
+          },
+          {"id": "GW02", "type": "wind", "bus": "B02", "gmax": 45, "power_curve": {
+          "1": 9.80, "2": 8.50, "3": 8.00, "4": 6.90, "5": 6.90, "6": 7.65,
+          "7": 8.25, "8": 8.10, "9": 7.30, "10": 6.70, "11": 7.00, "12": 6.7,
+          "13": 5.90, "14": 6.40, "15": 7.30, "16": 8.20, "17": 9.00, "18": 9.40,
+          "19": 11.00, "20": 11.50, "21": 12.90, "22": 11.30, "23": 10.10, "0": 8.90 }
+          },
+
+          {"id": "GH01", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 5, "for_": 0.010, "taxa_falha": 2, "taxa_reparo": 198, "mttf": 4380, "mttr": 45},
+          {"id": "GH02", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 5, "for_": 0.010, "taxa_falha": 2, "taxa_reparo": 198, "mttf": 4380, "mttr": 45},
+          {"id": "GH03", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 40, "for_": 0.020, "taxa_falha": 3, "taxa_reparo": 147, "mttf": 2920, "mttr": 60},
+          {"id": "GH04", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55},
+          {"id": "GH05", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55},
+          {"id": "GH06", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55},
+          {"id": "GH07", "type": "hydro", "plant": "UHE01", "bus": "B02", "gmax": 20, "for_": 0.015, "taxa_falha": 2.4, "taxa_reparo": 157.6, "mttf": 3650, "mttr": 55}
+     ],
+
+     "DHIDR": [
+          {"id": "UHE01", "volume_min": 100.0, "volume_max": 100.0}
+     ],
+
+     "DLIN": [
+          {"id": "LT01", "from_bus": "B01", "to_bus": "B03", "r": 0.0342, "x": 0.180, "b": 0.0212, "pmax": 85, "for_": 0.0017, "mttr": 16},
+          {"id": "LT02", "from_bus": "B02", "to_bus": "B04", "r": 0.1140, "x": 0.600, "b": 0.0704, "pmax": 71, "for_": 0.0057, "mttr": 16},
+          {"id": "LT03", "from_bus": "B01", "to_bus": "B02", "r": 0.0912, "x": 0.480, "b": 0.0564, "pmax": 71, "for_": 0.0045, "mttr": 16},
+          {"id": "LT04", "from_bus": "B03", "to_bus": "B04", "r": 0.0228, "x": 0.120, "b": 0.0142, "pmax": 71, "for_": 0.0011, "mttr": 16},
+          {"id": "LT05", "from_bus": "B03", "to_bus": "B05", "r": 0.0228, "x": 0.120, "b": 0.0142, "pmax": 71, "for_": 0.0011, "mttr": 16},
+          {"id": "LT06", "from_bus": "B01", "to_bus": "B03", "r": 0.0342, "x": 0.180, "b": 0.0212, "pmax": 85, "for_": 0.0017, "mttr": 16},
+          {"id": "LT07", "from_bus": "B02", "to_bus": "B04", "r": 0.1140, "x": 0.600, "b": 0.0704, "pmax": 71, "for_": 0.0057, "mttr": 16},
+          {"id": "LT08", "from_bus": "B04", "to_bus": "B05", "r": 0.0228, "x": 0.120, "b": 0.0212, "pmax": 71, "for_": 0.0011, "mttr": 16},
+          {"id": "LT09", "from_bus": "B05", "to_bus": "B06", "r": 0.0228, "x": 0.120, "b": 0.2112, "pmax": 71, "for_": 0.0011, "mttr": 16}
+     ],
+
+     "DLOAD": [
+          [ {"id": "L01", "bus": "B01", "demand_p": 0},
+          {"id": "L02", "bus": "B02", "demand_p": 20},
+          {"id": "L03", "bus": "B03", "demand_p": 85},
+          {"id": "L04", "bus": "B04", "demand_p": 40},
+          {"id": "L05", "bus": "B05", "demand_p": 20},
+          {"id": "L06", "bus": "B06", "demand_p": 20}
+          ]
+     ],
+
+        "perfil_carga": {"1": 0.4226, "2": 0.4275, "3": 0.4300, "4": 0.4545, "5": 0.5184, "6": 0.5872, "7": 0.6511, "8": 0.8354, "9": 0.8722, "10": 0.8821, "11": 0.8477, "12": 0.7568,
+        "13": 0.6855, "14": 0.6732, "15": 0.6830, "16": 0.6904, "17": 0.7322, "18": 0.7985, "19": 0.8575, "20": 0.8649, "21": 0.8206, "22": 0.7568, "23": 0.6388, "0": 0.5528
+     }
+}
+
